@@ -1,0 +1,18 @@
+{
+  "name": "ray",
+  "version": "1.0.0",
+  "title": "مكتبة ray للغة APL",
+  "description": "الحوسبة الموزعة للذكاء الاصطناعي. كلمات عربية للغة APL تلف حزمة ray.",
+  "entry": "ray_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ray"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ray"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ray"
+}
