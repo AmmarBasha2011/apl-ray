@@ -2372,7 +2372,6 @@ RAY_FUNCS = {
     "راي_سكريبتس_متماثل_شغّل_تشيك_ري_الريدي_ستارتيد": "ray.scripts.symmetric_run.check_ray_already_started",
     "راي_سكريبتس_متماثل_شغّل_تشيك_كلوستير_ريدي": "ray.scripts.symmetric_run.check_cluster_ready",
     "راي_سكريبتس_متماثل_شغّل_كورات_اند_فاليدات_ري_بدء_ارجس": "ray.scripts.symmetric_run.curate_and_validate_ray_start_args",
-    "راي_سيتوب_ديف_دو_لينك": "ray.setup-dev.do_link",
     "راي_كروس_لانجواج_جافا_اكتور_كلاس": "ray.cross_language.java_actor_class",
     "راي_كروس_لانجواج_جافا_فونكتيون": "ray.cross_language.java_function",
     "راي_كروس_لانجواج_كب_اكتور_كلاس": "ray.cross_language.cpp_actor_class",
